@@ -1,0 +1,7 @@
+2026-05-09 15:17:29,577 INFO Job start timestamp=2026-05-09T09:47:29.577875+00:00
+2026-05-09 15:17:29,631 INFO Config loaded and validated seed=42 window=5 version=v1
+2026-05-09 15:17:29,656 INFO Rows loaded rows=10000
+2026-05-09 15:17:29,656 INFO Processing step=rolling_mean window=5 prefix_policy=available_rows
+2026-05-09 15:17:29,658 INFO Processing step=signal_generation signals=10000
+2026-05-09 15:17:29,662 INFO Metrics summary {"latency_ms": 83, "metric": "signal_rate", "rows_processed": 10000, "seed": 42, "status": "success", "value": 0.4992, "version": "v1"}
+2026-05-09 15:17:29,662 INFO Job end status=success
